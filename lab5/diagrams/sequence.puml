@@ -1,0 +1,24 @@
+@startuml
+hide footbox
+participant "Клиент alice" as A
+participant "Сервер" as S
+participant "Клиент bob" as B
+S -> S : bind(), listen()
+A -> S : connect(), LOGIN (1, alice)
+S --> A : OK (1, LOGIN)
+B -> S : connect(), LOGIN (1, bob)
+S --> B : OK (1, LOGIN)
+A -> S : LIST_USERS (2)
+S --> A : USERS (2, alice,bob)
+A -> S : SEND (3, bob, Привет)
+S -> S : Поиск bob в реестре
+S -> B : MESSAGE (3, alice, bob, Привет)
+S --> A : OK (3, SEND)
+A -> S : SEND (4, stranger, Привет)
+S --> A : ERROR (4, NO_SUCH_USER)
+B -> S : LOGOUT (2)
+S --> B : OK (2, LOGOUT)
+S -> S : Удаление bob из реестра
+A -> S : LOGOUT (5)
+S --> A : OK (5, LOGOUT)
+@enduml

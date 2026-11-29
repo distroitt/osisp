@@ -1,0 +1,5 @@
+C:/Users/Дмитрий/Downloads/Telegram Desktop/ossp-labs6/ossp-labs/lab05-network/out/build/x64-Debug/CMakeFiles/chat_common.dir
+C:/Users/Дмитрий/Downloads/Telegram Desktop/ossp-labs6/ossp-labs/lab05-network/out/build/x64-Debug/CMakeFiles/server.dir
+C:/Users/Дмитрий/Downloads/Telegram Desktop/ossp-labs6/ossp-labs/lab05-network/out/build/x64-Debug/CMakeFiles/client.dir
+C:/Users/Дмитрий/Downloads/Telegram Desktop/ossp-labs6/ossp-labs/lab05-network/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Дмитрий/Downloads/Telegram Desktop/ossp-labs6/ossp-labs/lab05-network/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,14 @@
+test_boundary_participant_counts (test_model.ModelTests.test_boundary_participant_counts) ... ok
+test_explicit_overrides_are_order_independent (test_model.ModelTests.test_explicit_overrides_are_order_independent) ... ok
+test_global_deadline_cancels_and_releases (test_model.ModelTests.test_global_deadline_cancels_and_releases) ... ok
+test_individual_formula (test_model.ModelTests.test_individual_formula) ... ok
+test_invalid_parameters (test_model.ModelTests.test_invalid_parameters) ... ok
+test_json_file_matches_stdout (test_model.ModelTests.test_json_file_matches_stdout) ... ok
+test_log_resource_ownership (test_model.ModelTests.test_log_resource_ownership) ... ok
+test_stress_contention (test_model.ModelTests.test_stress_contention) ... ok
+test_timeout_releases_first_fork (test_model.ModelTests.test_timeout_releases_first_fork) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.689s
+
+OK

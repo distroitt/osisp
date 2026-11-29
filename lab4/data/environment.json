@@ -1,0 +1,13 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "version": "10.0.26200",
+  "architecture": "AMD64",
+  "logical_processors": 12,
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "compiler": "g++ (GCC) 12.3.0",
+  "binary_sha256": "d0dbc1e722435cf00f3d1fc4416c8773b8649610e4d904625a6f3242b69a6b54",
+  "source_sha256": "357f95b85254df9a7187c42b2343b1f42e10bbbd1c8aa421b9f81c64359bdedc",
+  "started_utc": "2026-11-09T17:31:31.185266+00:00",
+  "method": "sequential processes, quiet mode, 3 repetitions, fixed shuffled order",
+  "finished_utc": "2026-11-09T17:35:19.980123+00:00"
+}

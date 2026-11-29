@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant Main
+    participant Pi
+    participant First as Fork min CS
+    participant Second as Fork max CS
+    Main->>Pi: CreateThread
+    Main->>Pi: SetEvent start
+    Pi->>First: TryEnterCriticalSection
+    Pi->>Second: TryEnterCriticalSection
+    Note over Pi: EATING
+    Pi->>Second: LeaveCriticalSection
+    Pi->>First: LeaveCriticalSection
+    Pi-->>Main: FINISHED
+    Main->>Main: Wait and CloseHandle

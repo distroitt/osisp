@@ -1,0 +1,102 @@
+{
+  "philosophers": 7,
+  "cycles": 100,
+  "seed": 1000,
+  "student_id": 4,
+  "eat_ms": 5,
+  "think_ms": 5,
+  "wait_limit_ms": 10000,
+  "max_ms": 120000,
+  "elapsed_ms": 6921.8448,
+  "completed": 700,
+  "timeouts": 0,
+  "attempts": 700,
+  "mean_wait_ms": 29.771581,
+  "max_wait_ms": 649.338,
+  "throughput_ops_s": 101.129109,
+  "max_eating": 3,
+  "violations": 0,
+  "held_resources": 0,
+  "api_error": 0,
+  "cancelled": false,
+  "workers": [
+    {
+      "id": 0,
+      "tid": 23092,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 45.061478,
+      "max_wait_ms": 391.3672
+    },
+    {
+      "id": 1,
+      "tid": 12612,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 35.266158,
+      "max_wait_ms": 219.2037
+    },
+    {
+      "id": 2,
+      "tid": 5968,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 31.450017,
+      "max_wait_ms": 170.7992
+    },
+    {
+      "id": 3,
+      "tid": 22292,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 25.094518,
+      "max_wait_ms": 110.7152
+    },
+    {
+      "id": 4,
+      "tid": 1536,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 18.301429,
+      "max_wait_ms": 94.9314
+    },
+    {
+      "id": 5,
+      "tid": 6932,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 11.089238,
+      "max_wait_ms": 91.8055
+    },
+    {
+      "id": 6,
+      "tid": 21268,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 42.138232,
+      "max_wait_ms": 649.338
+    }
+  ],
+  "command": [
+    "build/philosophers.exe",
+    "--quiet",
+    "--philosophers",
+    "7",
+    "--eat-ms",
+    "5",
+    "--think-ms",
+    "5",
+    "--wait-ms",
+    "10000",
+    "--max-ms",
+    "120000"
+  ],
+  "recorded_utc": "2026-11-09T17:35:06.223069+00:00"
+}

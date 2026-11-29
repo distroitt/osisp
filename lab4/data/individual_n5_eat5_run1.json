@@ -1,0 +1,87 @@
+{
+  "philosophers": 5,
+  "cycles": 120,
+  "seed": 1388,
+  "student_id": 4,
+  "eat_ms": 5,
+  "think_ms": 5,
+  "wait_limit_ms": 10000,
+  "max_ms": 120000,
+  "elapsed_ms": 6468.0484,
+  "completed": 600,
+  "timeouts": 0,
+  "attempts": 600,
+  "mean_wait_ms": 22.480935,
+  "max_wait_ms": 232.6038,
+  "throughput_ops_s": 92.763684,
+  "max_eating": 2,
+  "violations": 0,
+  "held_resources": 0,
+  "api_error": 0,
+  "cancelled": false,
+  "workers": [
+    {
+      "id": 0,
+      "tid": 22080,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 32.062258,
+      "max_wait_ms": 232.6038
+    },
+    {
+      "id": 1,
+      "tid": 4100,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 22.324764,
+      "max_wait_ms": 186.2027
+    },
+    {
+      "id": 2,
+      "tid": 16400,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 17.565949,
+      "max_wait_ms": 186.1474
+    },
+    {
+      "id": 3,
+      "tid": 13912,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 10.365744,
+      "max_wait_ms": 92.9602
+    },
+    {
+      "id": 4,
+      "tid": 11324,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 30.085958,
+      "max_wait_ms": 170.6942
+    }
+  ],
+  "command": [
+    "build/philosophers.exe",
+    "--quiet",
+    "--philosophers",
+    "5",
+    "--eat-ms",
+    "5",
+    "--think-ms",
+    "5",
+    "--wait-ms",
+    "10000",
+    "--max-ms",
+    "120000",
+    "--individual",
+    "--student-id",
+    "4"
+  ],
+  "recorded_utc": "2026-11-09T17:32:07.388443+00:00"
+}

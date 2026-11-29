@@ -1,0 +1,46 @@
+[23:46:49.010] SERVER user=- peer=127.0.0.1:20004 op=START id=0 status=OK run=manual
+[23:46:49.022] SERVER user=- peer=127.0.0.1:53389 op=ACCEPT id=0 status=OK
+[23:46:49.022] SERVER user=- peer=127.0.0.1:53390 op=ACCEPT id=0 status=OK
+[23:46:49.022] SERVER user=- peer=127.0.0.1:53391 op=ACCEPT id=0 status=OK
+[23:46:49.022] SERVER user=- peer=127.0.0.1:53392 op=ACCEPT id=0 status=OK
+[23:46:49.088] SERVER user=- peer=127.0.0.1:53389 op=RECV id=1 status=OK type=LOGIN bytes=19
+[23:46:49.088] SERVER user=alice peer=127.0.0.1:53389 op=OK id=1 status=OK bytes=16
+[23:46:49.108] SERVER user=- peer=127.0.0.1:53390 op=RECV id=1 status=OK type=LOGIN bytes=17
+[23:46:49.108] SERVER user=bob peer=127.0.0.1:53390 op=OK id=1 status=OK bytes=16
+[23:46:49.108] SERVER user=- peer=127.0.0.1:53391 op=RECV id=1 status=OK type=LOGIN bytes=19
+[23:46:49.108] SERVER user=carol peer=127.0.0.1:53391 op=OK id=1 status=OK bytes=16
+[23:46:49.108] SERVER user=- peer=127.0.0.1:53392 op=RECV id=1 status=OK type=LOGIN bytes=19
+[23:46:49.108] SERVER user=- peer=127.0.0.1:53392 op=ERROR id=1 status=OK bytes=25
+[23:46:49.108] SERVER user=- peer=127.0.0.1:53392 op=DISCONNECT id=1 status=EOF
+[23:46:49.108] SERVER user=alice peer=127.0.0.1:53389 op=RECV id=2 status=OK type=LIST_USERS bytes=18
+[23:46:49.108] SERVER user=alice peer=127.0.0.1:53389 op=USERS id=2 status=OK bytes=29
+[23:46:49.108] SERVER user=alice peer=127.0.0.1:53389 op=RECV id=3 status=OK type=SEND bytes=36
+[23:46:49.108] SERVER user=bob peer=127.0.0.1:53390 op=MESSAGE id=3 status=OK bytes=45
+[23:46:49.108] SERVER user=alice peer=127.0.0.1:53389 op=ROUTE id=3 status=OK to=bob route_us=1.700000
+[23:46:49.108] SERVER user=alice peer=127.0.0.1:53389 op=OK id=3 status=OK bytes=15
+[23:46:49.108] SERVER user=carol peer=127.0.0.1:53391 op=RECV id=2 status=OK type=LIST_USERS bytes=18
+[23:46:49.108] SERVER user=carol peer=127.0.0.1:53391 op=USERS id=2 status=OK bytes=29
+[23:46:49.108] SERVER user=alice peer=127.0.0.1:53389 op=RECV id=4 status=OK type=SEND bytes=25
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=ERROR id=4 status=OK bytes=26
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=RECV id=5 status=OK type=UNKNOWN bytes=15
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=ERROR id=5 status=OK bytes=29
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=RECV id=6 status=OK type=SEND bytes=16
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=ERROR id=6 status=OK bytes=22
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=RECV id=6 status=OK type=LIST_USERS bytes=18
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=ERROR id=6 status=OK bytes=26
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=RECV id=7 status=OK type=LIST_USERS bytes=18
+[23:46:49.109] SERVER user=carol peer=127.0.0.1:53391 op=DISCONNECT id=2 status=EOF
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=USERS id=7 status=OK bytes=23
+[23:46:49.109] SERVER user=bob peer=127.0.0.1:53390 op=RECV id=2 status=OK type=LOGOUT bytes=14
+[23:46:49.109] SERVER user=bob peer=127.0.0.1:53390 op=OK id=2 status=OK bytes=17
+[23:46:49.109] SERVER user=bob peer=127.0.0.1:53390 op=DISCONNECT id=2 status=ENDED type=LOGOUT
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=RECV id=37 status=OK type=LIST_USERS bytes=19
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=USERS id=37 status=OK bytes=20
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=RECV id=38 status=OK type=LOGOUT bytes=15
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=OK id=38 status=OK bytes=18
+[23:46:49.109] SERVER user=alice peer=127.0.0.1:53389 op=DISCONNECT id=38 status=ENDED type=LOGOUT
+[23:46:49.110] SERVER user=- peer=127.0.0.1:53393 op=ACCEPT id=0 status=OK
+[23:46:49.110] SERVER user=- peer=127.0.0.1:53393 op=DISCONNECT id=0 status=ERROR BAD_LENGTH
+[23:46:49.110] SERVER user=- peer=127.0.0.1:53394 op=ACCEPT id=0 status=OK
+[23:46:50.613] SERVER user=- peer=127.0.0.1:53394 op=DISCONNECT id=0 status=ERROR recv WSA=10060 Попытка установить соединение была безуспешной, т.к. от другого компьютера за требуемое время не получен нужный отклик, или было разорвано уже установленное соединение из-за неверного отклика уже подключенного компьютера.
+[23:46:50.628] SERVER user=- peer=127.0.0.1:20004 op=STOP id=0 status=OK run=manual

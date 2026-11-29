@@ -1,0 +1,9 @@
+occupied port
+fragmented header and UTF-8 body
+unique client name
+coalesced requests, LIST_USERS and private UTF-8 delivery
+unknown recipient, unknown command, invalid fields and repeated request ID
+cleanup on EOF and on LOGOUT
+invalid length rejected before reading the body
+partial frame timeout and server shutdown
+connection refused

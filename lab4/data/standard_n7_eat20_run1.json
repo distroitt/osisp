@@ -1,0 +1,102 @@
+{
+  "philosophers": 7,
+  "cycles": 100,
+  "seed": 1000,
+  "student_id": 4,
+  "eat_ms": 20,
+  "think_ms": 5,
+  "wait_limit_ms": 10000,
+  "max_ms": 120000,
+  "elapsed_ms": 12590.8472,
+  "completed": 700,
+  "timeouts": 0,
+  "attempts": 700,
+  "mean_wait_ms": 59.502702,
+  "max_wait_ms": 765.2314,
+  "throughput_ops_s": 55.595941,
+  "max_eating": 3,
+  "violations": 0,
+  "held_resources": 0,
+  "api_error": 0,
+  "cancelled": false,
+  "workers": [
+    {
+      "id": 0,
+      "tid": 4576,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 87.327312,
+      "max_wait_ms": 765.2314
+    },
+    {
+      "id": 1,
+      "tid": 22176,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 71.905981,
+      "max_wait_ms": 608.1727
+    },
+    {
+      "id": 2,
+      "tid": 21540,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 63.939124,
+      "max_wait_ms": 358.3563
+    },
+    {
+      "id": 3,
+      "tid": 21696,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 49.990317,
+      "max_wait_ms": 295.991
+    },
+    {
+      "id": 4,
+      "tid": 22480,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 38.043555,
+      "max_wait_ms": 150.7754
+    },
+    {
+      "id": 5,
+      "tid": 20456,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 22.430383,
+      "max_wait_ms": 109.7777
+    },
+    {
+      "id": 6,
+      "tid": 16816,
+      "completed": 100,
+      "timeouts": 0,
+      "attempts": 100,
+      "mean_wait_ms": 82.882242,
+      "max_wait_ms": 655.7445
+    }
+  ],
+  "command": [
+    "build/philosophers.exe",
+    "--quiet",
+    "--philosophers",
+    "7",
+    "--eat-ms",
+    "20",
+    "--think-ms",
+    "5",
+    "--wait-ms",
+    "10000",
+    "--max-ms",
+    "120000"
+  ],
+  "recorded_utc": "2026-11-09T17:32:00.903482+00:00"
+}

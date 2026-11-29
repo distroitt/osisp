@@ -1,0 +1,105 @@
+{
+  "philosophers": 7,
+  "cycles": 120,
+  "seed": 1388,
+  "student_id": 4,
+  "eat_ms": 5,
+  "think_ms": 5,
+  "wait_limit_ms": 10000,
+  "max_ms": 120000,
+  "elapsed_ms": 7728.7698,
+  "completed": 840,
+  "timeouts": 0,
+  "attempts": 840,
+  "mean_wait_ms": 27.329942,
+  "max_wait_ms": 452.7172,
+  "throughput_ops_s": 108.684826,
+  "max_eating": 3,
+  "violations": 0,
+  "held_resources": 0,
+  "api_error": 0,
+  "cancelled": false,
+  "workers": [
+    {
+      "id": 0,
+      "tid": 17896,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 39.999592,
+      "max_wait_ms": 452.7172
+    },
+    {
+      "id": 1,
+      "tid": 1516,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 34.973162,
+      "max_wait_ms": 343.9684
+    },
+    {
+      "id": 2,
+      "tid": 12500,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 29.458239,
+      "max_wait_ms": 241.8303
+    },
+    {
+      "id": 3,
+      "tid": 1632,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 21.586823,
+      "max_wait_ms": 125.4066
+    },
+    {
+      "id": 4,
+      "tid": 12824,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 16.703166,
+      "max_wait_ms": 83.2154
+    },
+    {
+      "id": 5,
+      "tid": 21188,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 9.446549,
+      "max_wait_ms": 67.0463
+    },
+    {
+      "id": 6,
+      "tid": 21172,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 39.142063,
+      "max_wait_ms": 436.4205
+    }
+  ],
+  "command": [
+    "build/philosophers.exe",
+    "--quiet",
+    "--philosophers",
+    "7",
+    "--eat-ms",
+    "5",
+    "--think-ms",
+    "5",
+    "--wait-ms",
+    "10000",
+    "--max-ms",
+    "120000",
+    "--individual",
+    "--student-id",
+    "4"
+  ],
+  "recorded_utc": "2026-11-09T17:33:59.986998+00:00"
+}

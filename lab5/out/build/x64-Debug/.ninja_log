@@ -1,0 +1,9 @@
+# ninja log v6
+28	4443	8172349225425877	CMakeFiles/client.dir/src/client/main.cpp.obj	84a1bdb63d4750bf
+14	4574	8172349225322501	CMakeFiles/chat_common.dir/src/common/chat.cpp.obj	df9b202e0b71d98a
+4575	4792	8172349270944914	chat_common.lib	66c61761ff0173c9
+4793	5758	8172349273120704	client.exe	2f94bb8987323b18
+64	4078	8172349434657130	CMakeFiles/server.dir/src/server/main.cpp.obj	c5538a2b0161f3cd
+4080	4983	8172349474925482	server.exe	b96a78de5b7d6aed
+20	4376	8172368255221242	CMakeFiles/server.dir/src/server/main.cpp.obj	c5538a2b0161f3cd
+4378	4924	8172368298795950	server.exe	b96a78de5b7d6aed

@@ -1,0 +1,105 @@
+{
+  "philosophers": 7,
+  "cycles": 120,
+  "seed": 1388,
+  "student_id": 4,
+  "eat_ms": 20,
+  "think_ms": 5,
+  "wait_limit_ms": 10000,
+  "max_ms": 120000,
+  "elapsed_ms": 14694.4768,
+  "completed": 840,
+  "timeouts": 0,
+  "attempts": 840,
+  "mean_wait_ms": 58.050587,
+  "max_wait_ms": 498.778,
+  "throughput_ops_s": 57.164335,
+  "max_eating": 3,
+  "violations": 0,
+  "held_resources": 0,
+  "api_error": 0,
+  "cancelled": false,
+  "workers": [
+    {
+      "id": 0,
+      "tid": 15960,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 82.513523,
+      "max_wait_ms": 374.1444
+    },
+    {
+      "id": 1,
+      "tid": 3464,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 67.504997,
+      "max_wait_ms": 373.2695
+    },
+    {
+      "id": 2,
+      "tid": 19080,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 59.918742,
+      "max_wait_ms": 241.3062
+    },
+    {
+      "id": 3,
+      "tid": 6468,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 51.786082,
+      "max_wait_ms": 216.8955
+    },
+    {
+      "id": 4,
+      "tid": 23384,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 37.849879,
+      "max_wait_ms": 125.7655
+    },
+    {
+      "id": 5,
+      "tid": 9868,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 26.137564,
+      "max_wait_ms": 124.2651
+    },
+    {
+      "id": 6,
+      "tid": 6212,
+      "completed": 120,
+      "timeouts": 0,
+      "attempts": 120,
+      "mean_wait_ms": 80.643325,
+      "max_wait_ms": 498.778
+    }
+  ],
+  "command": [
+    "build/philosophers.exe",
+    "--quiet",
+    "--philosophers",
+    "7",
+    "--eat-ms",
+    "20",
+    "--think-ms",
+    "5",
+    "--wait-ms",
+    "10000",
+    "--max-ms",
+    "120000",
+    "--individual",
+    "--student-id",
+    "4"
+  ],
+  "recorded_utc": "2026-11-09T17:34:31.317020+00:00"
+}

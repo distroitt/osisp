@@ -1,0 +1,15 @@
+flowchart TD
+    A[THINKING] --> B[WAITING]
+    B --> C[TryEnter first=min left right]
+    C --> D[TryEnter second=max left right]
+    D --> E[EATING]
+    E --> F[Release second then first]
+    F --> G{Cycles remain}
+    G -->|yes| A
+    G -->|no| H[FINISHED]
+    C -->|timeout| T[Release held resources]
+    D -->|timeout| T
+    T --> G
+    C -->|global deadline or stop| S[Release held resources and finish]
+    D -->|global deadline or stop| S
+    E -->|stop| S
