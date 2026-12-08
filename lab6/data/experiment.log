@@ -1,0 +1,58 @@
+[16:18:30.003] SEED_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK profile=standard seed=1388
+[16:18:30.011] SEED_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK seed=1388 created=138 errors=0
+[16:18:30.039] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK depth=2
+[16:18:30.039] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK visited=12 matched=4 errors=0
+[16:18:30.040] CSV_EXPORT object=standard_2_1.csv status=OK rows=4
+[16:18:30.086] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK depth=2
+[16:18:30.087] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK visited=12 matched=4 errors=0
+[16:18:30.087] CSV_EXPORT object=standard_2_2.csv status=OK rows=4
+[16:18:30.117] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK depth=2
+[16:18:30.118] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK visited=12 matched=4 errors=0
+[16:18:30.118] CSV_EXPORT object=standard_2_3.csv status=OK rows=4
+[16:18:30.147] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK depth=4
+[16:18:30.148] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK visited=66 matched=20 errors=0
+[16:18:30.149] CSV_EXPORT object=standard_4_1.csv status=OK rows=20
+[16:18:30.191] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK depth=4
+[16:18:30.193] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK visited=66 matched=20 errors=0
+[16:18:30.193] CSV_EXPORT object=standard_4_2.csv status=OK rows=20
+[16:18:30.225] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK depth=4
+[16:18:30.226] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK visited=66 matched=20 errors=0
+[16:18:30.226] CSV_EXPORT object=standard_4_3.csv status=OK rows=20
+[16:18:30.253] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK depth=6
+[16:18:30.255] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK visited=138 matched=40 errors=0
+[16:18:30.256] CSV_EXPORT object=standard_6_1.csv status=OK rows=40
+[16:18:30.298] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK depth=6
+[16:18:30.300] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK visited=138 matched=40 errors=0
+[16:18:30.301] CSV_EXPORT object=standard_6_2.csv status=OK rows=40
+[16:18:30.330] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK depth=6
+[16:18:30.332] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_standard_8f4e91c3592a status=OK visited=138 matched=40 errors=0
+[16:18:30.333] CSV_EXPORT object=standard_6_3.csv status=OK rows=40
+[16:18:30.360] SEED_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK profile=individual seed=1388
+[16:18:30.369] SEED_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK seed=1388 created=184 errors=0
+[16:18:30.397] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK depth=2
+[16:18:30.397] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK visited=16 matched=5 errors=0
+[16:18:30.399] CSV_EXPORT object=individual_2_1.csv status=OK rows=5
+[16:18:30.441] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK depth=2
+[16:18:30.442] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK visited=16 matched=5 errors=0
+[16:18:30.442] CSV_EXPORT object=individual_2_2.csv status=OK rows=5
+[16:18:30.469] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK depth=2
+[16:18:30.470] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK visited=16 matched=5 errors=0
+[16:18:30.471] CSV_EXPORT object=individual_2_3.csv status=OK rows=5
+[16:18:30.500] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK depth=4
+[16:18:30.501] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK visited=88 matched=22 errors=0
+[16:18:30.502] CSV_EXPORT object=individual_4_1.csv status=OK rows=22
+[16:18:30.545] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK depth=4
+[16:18:30.546] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK visited=88 matched=22 errors=0
+[16:18:30.547] CSV_EXPORT object=individual_4_2.csv status=OK rows=22
+[16:18:30.577] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK depth=4
+[16:18:30.578] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK visited=88 matched=22 errors=0
+[16:18:30.579] CSV_EXPORT object=individual_4_3.csv status=OK rows=22
+[16:18:30.608] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK depth=6
+[16:18:30.611] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK visited=184 matched=48 errors=0
+[16:18:30.612] CSV_EXPORT object=individual_6_1.csv status=OK rows=48
+[16:18:30.658] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK depth=6
+[16:18:30.662] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK visited=184 matched=48 errors=0
+[16:18:30.663] CSV_EXPORT object=individual_6_2.csv status=OK rows=48
+[16:18:30.692] SEARCH_START object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK depth=6
+[16:18:30.695] SEARCH_END object=HKEY_CURRENT_USER\Software\OSiSP\Lab06\Student_004\Run_individual_7935f0ff1fcb status=OK visited=184 matched=48 errors=0
+[16:18:30.696] CSV_EXPORT object=individual_6_3.csv status=OK rows=48
